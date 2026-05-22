@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nguyễn Công Danh">
+    <title>FAQ - Cửa Hàng Thức Ăn Nhanh</title>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "Cửa hàng có bán bánh mì Thổ Nhĩ Kỳ không?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Có, chúng tôi phục vụ bánh mì Thổ Nhĩ Kỳ nóng hổi mỗi ngày."
+        }
+      }, {
+        "@type": "Question",
+        "name": "Cửa hàng mở cửa từ mấy giờ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cửa hàng mở cửa từ 6h00 sáng đến 22h00 tối các ngày trong tuần."
+        }
+      }]
+    }
+    </script>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 20px; line-height: 1.6; }
+        .takeaway { background: #f4f4f4; padding: 10px; border-left: 4px solid #ff9900; }
+        .form-box { border: 1px solid #ccc; padding: 15px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <h1>Hỏi Đáp (Q&A) - Cửa Hàng Fast Food</h1>
+    
+    <div class="takeaway">
+        <strong>Tóm tắt nhanh:</strong> Trang này giải đáp các thắc mắc về thực đơn, thời gian hoạt động và biểu mẫu thêm món mới cho hệ thống quản lý.
+    </div>
+
+    <h2>Cửa hàng có bán bánh mì Thổ Nhĩ Kỳ không?</h2>
+    <p>Có, chúng tôi phục vụ bánh mì Thổ Nhĩ Kỳ nóng hổi mỗi ngày.</p>
+
+    <h2>Cửa hàng mở cửa từ mấy giờ?</h2>
+    <p>Cửa hàng mở cửa từ 6h00 sáng đến 22h00 tối các ngày trong tuần.</p>
+
+    <div class="form-box">
+        <h3>Form Đề xuất món mới (Dành cho nội bộ)</h3>
+        <form onsubmit="alert('Đã gửi thành công!'); return false;">
+            <label>Giá bán (VND):</label><br>
+            <input type="number" min="0" required><br><br>
+            
+            <label>Mô tả món ăn:</label><br>
+            <input type="text" pattern="\s*\S+(?:\s+\S+)+\s*" title="Mô tả phải chứa ít nhất 2 từ" required><br><br>
+            
+            <button type="submit">Gửi đề xuất</button>
+        </form>
+    </div>
+
+</body>
+</html>
